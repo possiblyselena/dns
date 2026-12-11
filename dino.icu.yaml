@@ -61,6 +61,18 @@
 aan: # yassinbs@yahoo.com
 - type: CNAME
   value: cname.vercel-dns.com.
+abc: # U0BMJP5HD7T
+- type: CNAME
+  value: hc-dns.justawebsite.cc.
+_acme-challenge.abc:
+# U0BMJP5HD7T
+- type: TXT
+  values:
+  - XuexMwdmFssnDE7xoWjq0N95Up5XGNO4seVZ0cLthY4
+  - QrsRxuS1vwF28qfY1BPauvP-yA0SRbTN66IhTVQA3zo
+_cf-custom-hostname.abc: # U0BMJP5HD7T
+- type: TXT
+  value: 7b99d29d-0a48-4ddb-a6fe-04c1cd60cbd6
 ai: # Suprised no one took this yet!
 - ttl: 600   # + AI
   type: CNAME   # https://github.com/elijah629/web2050,
@@ -158,6 +170,9 @@ andrew: # by https://github.com/anddddrew
   ttl: 600
   type: CNAME
   value: nijmeh.xyz.
+anontoolbox: # karelcerny404@seznam.cz U0CC2CFL14L
+- type: TXT
+  value: domain-verification=anontoolbox
 ansh:
   ttl: 600
   type: CNAME
@@ -241,6 +256,13 @@ bin: # by U07FD57JN67 (adi // pizzalover125)
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+bishkek: # abdihamitov2008adel@gmail.com U0AA5TN7STS
+  ttl: 600
+  type: CNAME
+  value: cname.vercel-dns.com.
+blanche: # evanxdsouza@gmail.com U0AHS9VLG0K
+- type: CNAME
+  value: dashboard.automiq.me.
 blit: # U07JEDAMFV3
   ttl: 600
   type: A
@@ -290,6 +312,9 @@ bugged: # piescrap23@gmail.com https://github.com/nilanshsharma23/bugged
 - ttl: 600
   type: A
   value: 216.198.79.1
+buildbelgium: # vancranemmerlin@gmail.com U0BM2U9QQ8Z
+- type: CNAME
+  value: cname.vercel-dns.com.
 builders-club: #turtlesy1234@gmail.com U0AM2DYC3FB
 - ttl: 600
   type: CNAME
@@ -327,6 +352,9 @@ catalyst: # U09G5KPFTSL
 - ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+chand: # roy.biswarup2012@gmail.com
+- type: CNAME
+  value: chand6464.github.io.
 channels: # an API for getting slack channels and their IDs
   ttl: 600
   type: CNAME
@@ -342,6 +370,9 @@ chatroom: # U0928R2L93R
 chess: # by https://github.com/leecheeyong/chinese-chess
   ttl: 600
   type: CNAME
+  value: cname.vercel-dns.com.
+chronicles: # creatorpoints.dev@gmail.com U0BQFSHAV9T
+- type: CNAME
   value: cname.vercel-dns.com.
 cipher: # rupnil.mondal2+hackclub@gmail.com; Rupnil Codes, slack: U0A4UTULSLE
 - ttl: 600
@@ -393,6 +424,9 @@ corechat: # aradforsure@gmaul.com U0AJN9LJDGS
   ttl: 600
   type: CNAME
   value: aradjpy.github.io.
+cpoints: # creatorpoints.dev@gmail.com U0BQFSHAV9T
+- type: CNAME
+  value: cname.vercel-dns.com.
 cq: # @ruben (U0AHNB20WDD) on slack, ruben@scstudios.tech https://github.com/code2344/contact-website
   ttl: 600
   type: A
@@ -405,6 +439,12 @@ cslide:
   ttl: 600
   type: CNAME
   value: leecheeyong.github.io.
+cupertab: # zeyadhost@duck.com U0A7VPG9RD4
+- type: CNAME
+  value: zeyadhost.github.io.
+cyberandtechatc: # U0CEQNTCHU7
+- type: CNAME
+  value: asharts-ts.github.io.
 dale: # daleleyland@icloud.com
 - type: CNAME
   value: cname.vercel-dns.com.
@@ -492,6 +532,9 @@ e: # drawing app - by https://github.com/sporeball
   ttl: 600
   type: CNAME
   value: sporeball.github.io.
+easythere: # creatorpoints.dev@gmail.com U0BQFSHAV9T
+- type: CNAME
+  value: cname.vercel-dns.com.
 egg-labs: # just a WIP catalogue of tools for HCTG, U092UGQGHHP
   ttl: 600
   type: CNAME
@@ -525,6 +568,9 @@ erdtree: # erdtree.dino.icu - contact @justhypex on discord for issues/enquiries
   values:
   - exchange: mail.vortex.skyfall.dev.
     preference: 500
+time-api.ereninki: # eren61794@gmail.com U0ASCU7PCAW
+- type: CNAME
+  value: ereninki.hackclub.app.
 evan:
   ttl: 600
   type: A
@@ -552,10 +598,14 @@ featuretracker:
   ttl: 600
   type: CNAME
   value: cloudwaddie.hackclub.app.
-felix: # jacob.navaratne@outlook.com | Jacob Navaratne | @Jacob on Slack!
-  ttl: 600
+felix: # jacob.navaratne@outlook.com | Jacob Navaratne | @Jacob N on Slack! | U0AEYDUCLKF
+- ttl: 600
   type: CNAME
-  value: smartsparkcoding.github.io.
+  value: jacobnavaratne.github.io.
+fern: # U0BJ9RRNS3V | or ferntasticvr on github or ferntastical on codeberg
+- ttl: 600
+  type: CNAME
+  value: fern.hackclub.app.
 fhs: # U07V1ND4H0Q
 - type: A
   value: 216.198.79.1
@@ -604,9 +654,6 @@ fullhouse: #niko@nikoo.dev U08SF8MVC82
 galaxybrain: # aaranysaini4@gmail.com U0B78MFGH9P
 - type: A
   value: 216.198.79.1
-game-a-tale: # creatorpoints.dev@gmail.com U0BQFSHAV9T
-- type: CNAME
-  value: cname.vercel-dns.com.
 get: # sabhya.aggarwal@icloud.com U0A83DB0TRN
 - ttl: 600
   type: A
@@ -642,6 +689,9 @@ hacktive: # Origamibooklover@gmail.com
 - ttl: 600
   type: CNAME
   value: vrhshacktive.github.io.
+hacktrail: # U06PUN13XHT
+- type: CNAME
+  value: swamstick.hackclub.app.
 hacktv:
 - ttl: 600
   type: CNAME
@@ -668,6 +718,9 @@ hcmobile: # U092329JX89
 hcvidisha: # arjavjain0703@gmail.com
 - type: CNAME
   value: cname.vercel-dns.com.
+helios: # U0A06EPFV45 hi@partavocado.cc
+- type: A
+  value: 216.198.79.1
 hell: # kawalekkrzysztof233@proton.me U0BE4R92TUJ
 - type: CNAME
   value: hell-login-portal.vercel.app.
@@ -702,12 +755,12 @@ dev.hkgi: # HKGI test instance
   ttl: 3600
   type: CNAME
   value: garden.devcara.com.
+hls: # U0A06EPFV45 hi@partavocado.cc
+- type: A
+  value: 216.198.79.1
 hmt-clan: # admin@henrymeyer.de U0B1CCSCCLF
 - type: A
   value: 216.198.79.1
-horizon-api: # bluetab410@gmail.com U0B8VJ3EYDA
-- type: A
-  value: 152.70.77.127
 hypothesis: # rasmus.stenlund@gmail.com
   ttl: 600
   type: CNAME
@@ -719,9 +772,15 @@ icons: # yoda - https://github.com/yodalightsabr/icons-dino-icu - a CDN for @hac
   ttl: 600
   type: A
   value: 76.76.21.21
+_acme-challenge.abc.dino.icu: # U0BMJP5HD7T
+- type: TXT
+  value: VYNutGVxxyp9iRtT2uAGPb52hWTKaP20PPsqLW5xsHM
 idli: # jaykrishnatj@proton.me | Github: https://github.com/idli69
 - type: CNAME
   value: ubu.hackclub.app.
+ihsan: # Ihsanahamedkhan@gmail.com
+- type: CNAME
+  value: a.selfhosted.hackclub.com.
 inherit: # contact at mtthsschrbr@proton.me or @mtthsschrbr on slack
 - ttl: 600
   type: CNAME
@@ -747,13 +806,22 @@ innohacks: #efe
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+innovatediab: # adityajain1225@gmail.com  /U0BMAPM5AQL
+- type: CNAME
+  value: innovate-diab.github.io.
+innovatediab-gallery: # adityajain1225@gmail.com  /U0BMAPM5AQL
+- type: CNAME
+  value: innovate-diab.github.io.
+itsjxnah: # itsjxnah.public@proton.me
+- type: CNAME
+  value: portfolio-itsjxnah.vercel.app.
 jackson: # jackson.coopernz@gmail.com
 - type: CNAME
   value: cname.vercel-dns.com.
-jacob: # Jacob N // @Jacob // U0AEYDUCLKF
-  ttl: 600
+jacob: # Jacob N // @Jacob N // U0AEYDUCLKF
+- ttl: 600
   type: CNAME
-  value: smartsparkcoding.github.io.
+  value: jacobnavaratne.github.io.
 jamesite: # Jame on slack // JamesFerris447@gmail.com // U09K59BPM2M
   ttl: 600
   type: CNAME
@@ -766,6 +834,9 @@ javier: # by https://github.com/J-cordz - my personal hack club scrapbook
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+jmsshc: # Niko3636@proton.me U0A0HQ4TYJX
+- type: CNAME
+  value: niko.hackclub.app.
 jugaad: # aryan17550@gmail.com
 - ttl: 600
   type: CNAME
@@ -782,6 +853,15 @@ blog.kashyap: # by @kashsuks (U084D1T5ZV0) for blog site
   ttl: 600
   type: CNAME
   value: kashyapblog.netlify.app.
+kedvdv: # keithalexandrete@gmail.com
+- type: MX
+  values:
+  - exchange: mx1.improvmx.com.
+    preference: 10
+  - exchange: mx2.improvmx.com.
+    preference: 20
+- type: TXT
+  value: "v=spf1 include:spf.improvmx.com ~all"
 kevin: # Kevin Yang
   ttl: 600
   type: CNAME
@@ -842,6 +922,9 @@ leo:
   ttl: 600
   type: CNAME
   value: wilkin.xyz.
+leosdns: # leolevd@leolevd.dev
+- type: A
+  value: 1.1.1.1
 levelzero: # @arjav0703 (gh) - ysws website
   ttl: 600
   type: A
@@ -858,6 +941,12 @@ librechatadi: # reach.adit.sharma@gmail.com
 lifemaxx: # U0APWRCML2J
 - type: A
   value: 216.198.79.1
+linus: # a+hcdns@linus.my
+- type: CNAME
+  value: linuskang.github.io.
+_github-pages-challenge-linuskang.linus: # a+hcdns@linus.my
+- type: TXT
+  value: 284263ac0fef5ba1521aecc573e47e
 lkmw:
   ttl: 600
   type: CNAME
@@ -865,7 +954,17 @@ lkmw:
 loadout: # jeremyyeboahdarko@gmail.com
 - ttl: 600
   type: A
-  value: 216.198.79.1
+  value: 65.108.74.29
+- ttl: 600
+  type: TXT
+  value: "domain-verification=jeremy-d"   # Nest dashboard domain verification
+review.loadout: # jeremyyeboahdarko@gmail.com | LOADOUT reviewer desk
+- ttl: 600
+  type: A
+  value: 65.108.74.29
+- ttl: 600
+  type: TXT
+  value: "domain-verification=jeremy-d"   # Nest dashboard domain verification
 loners: # support+loners@swehosting.pl
 - ttl: 600
   type: CNAME
@@ -882,6 +981,10 @@ lyon:
   ttl: 600
   type: CNAME
   value: lyon-website.pages.dev.
+m: # dani@hackclub.com - for use on hq's local network
+  ttl: 600
+  type: A
+  value: 10.40.77.236
 mail: # a page to share your email with orpheus
   ttl: 600
   type: CNAME
@@ -901,6 +1004,15 @@ ghost.deployment.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
 reverse.deployment.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
 - type: CNAME
   value: evanxdsouza.hackclub.app.
+docs.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
+- type: CNAME
+  value: cname.mintlify.builders.
+_acme-challenge.docs.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
+- type: TXT
+  value: H1O82q1Ys9yfUDFCufILg2RUVoD1vlnMWchlPteulFU
+_cf-custom-hostname.docs.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
+- type: TXT
+  value: f44a9f02-4745-4284-b434-2551aa70e545
 forms.mangrove: # evanxdsouza@gmail.com U0AHS9VLG0K
 - type: CNAME
   value: evanxdsouza.hackclub.app.
@@ -934,6 +1046,10 @@ mindson: # by rajan
   ttl: 600
   type: CNAME
   value: mindson.netlify.app.
+misfit: # rj | rishitjain22@gmail.com U0CAVTL1N3W
+- ttl: 600
+  type: CNAME
+  value: rishitjain-dev.github.io.
 misskey: #hackisskey | korange753@gmail.com U091Q2MS3T9
 - ttl: 600
   type: ALIAS
@@ -955,6 +1071,9 @@ monty: # contact via adelinmihai071@gmail.com
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+mossy: # U0A3B4R6T9B
+- type: CNAME
+  value: website-iota-vert-28.vercel.app.
 motivation:
   ttl: 600
   type: CNAME
@@ -981,6 +1100,14 @@ mysphere: # U081RF7D23D
   ttl: 600
   type: CNAME
   value: mh-wah.github.io.
+net: # not.amplify@night-x.com
+- ttl: 600
+  type: CNAME
+  value: nightwisp.me
+"*.net": # not.amplify@night-x.com
+- ttl: 600
+  type: CNAME
+  value: nightwisp.me
 nic-67: # Nic-67 root-67@lavache.com
   ttl: 600
   type: A
@@ -997,6 +1124,9 @@ nimit: #https://github.com/NimitVijayvargee/nimitvijayvargee.github.io/
   ttl: 600
   type: CNAME
   value: nimitvijayvargee.github.io.
+nobenexora: # @noben_nobi | U0BK4TLEGSD
+- type: CNAME
+  value: cname.vercel-dns.com.
 node:
 - ttl: 600
   type: CNAME
@@ -1061,6 +1191,13 @@ overflow:
   ttl: 600
   type: CNAME
   value: overflow.craigg.hackclub.app.
+parallax: # g469dr6wdz@privaterelay.appleid.com
+- ttl: 600
+  type: A
+  value: 65.108.74.29
+- ttl: 600
+  type: TXT
+  value: "domain-verification=jeremy-d"   # Nest dashboard domain verification
 paths: # christian U0938MZG8Q6
   ttl: 600
   type: A
@@ -1083,6 +1220,9 @@ periodic:
   ttl: 600
   type: CNAME
   value: leecheeyong.github.io.
+photon: # creatorpoints.dev@gmail.com U0BQFSHAV9T
+- type: CNAME
+  value: cname.vercel-dns.com.
 piyush:
   ttl: 600
   type: CNAME
@@ -1094,6 +1234,9 @@ playground: #https://github.com/thagreatjoel/Playground
   ttl: 600
   type: CNAME
   value: hardwareplayground.netlify.app.
+podium: # jolly@hackclub.com U08CJCZ2Z9S
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 premier: # rushil@hackclub.com U020X4GCWSF
   ttl: 600
   type: CNAME
@@ -1112,6 +1255,9 @@ pv0: # slack ID: U0AUTFQQUQP
   ttl: 600
   type: CNAME
   value: phntsmgr-v0.pages.dev.
+py-crawler: # mastepieter16@gmail.com U0ART1VCZ0Q
+- type: AAAA
+  value: 2a01:4f9:3080:3192::2131
 qr: # A hack club themed QR code generator
   ttl: 600
   type: CNAME
@@ -1119,10 +1265,16 @@ qr: # A hack club themed QR code generator
 quotes: # ocoincs@gmail.com U091JJ2JF8E
 - type: CNAME
   value: quotes.qwik.top.
+qwerty: # nirvaan@kakao.com U0AF7QR9J77
+- type: CNAME
+  value: duckida.github.io.
 racked: # Jan Koch (jan.koch@hexagonical.ch or <@U087PR1B2HX> on the slack)
 - ttl: 600
   type: CNAME
   value: hexagonical.xyz.
+radforge: # Rudra Goel - radforge@rudragoyel.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 re-dream: # zachnoahstein@gmail.com U080Y31KUE7
   ttl: 300
   type: CNAME
@@ -1139,6 +1291,9 @@ reforge: # anantparikh014@gmail.com [U0A9V5E6945] | Reforge YSWS
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+relay: # keithalexandrete@gmail.com
+- type: A
+  value: 216.198.79.1
 render: # samuelessemail@gmail.com -  Render
   ttl: 600
   type: A
@@ -1159,8 +1314,8 @@ ritam: # ritam.misra.rm@gmail.com
 - type: CNAME
   value: capewerd.hackclub.app.
 rnabil: # rnabilaltamis14@gmail.com
-- type: CNAME
-  value: rnabil.hackclub.app.
+- type: AAAA
+  value: 2402:8780:1073:9f50:428d:5cff:fe16:d25b
 robonexus: # atharvam682@gmail.com
 - type: A
   value: 216.198.79.1
@@ -1218,6 +1373,9 @@ saleh: # UNNFFSMT8
   ttl: 300
   type: CNAME
   value: alisaleh.pages.dev # Legacy Veteran Hack Clubber Portfolio Site, Originally (Formerly) Hosted at Saleh.hackclub.com
+sammugames: # singhalshamaksh@gmail.com
+- type: CNAME
+  value: sammugames.github.io.
 saturnyx: # https://github.com/saturnyx/saturnyx.github.io
   ttl: 600
   type: CNAME
@@ -1238,6 +1396,9 @@ schemabuilder: # hackclub-dns@fabian.ternismail.de U0B8JTZDTKQ
 - ttl: 18000
   type: A
   value: 77.90.15.2   # vweb01.eu
+scramjet: # echo@hackclub.com
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 sdheeraj: # https://github.com/17sdheeraj/17sdheeraj.github.io
   ttl: 600
   type: CNAME
@@ -1276,6 +1437,9 @@ short: # short.dino.icu; by kunal botla (.com)
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+shortcut: # harora@elipseday.xyz
+- type: A
+  value: 216.198.79.1
 sk: # sk.dino.icu unofficial hackclub sharkey instance
   ttl: 600
   type: CNAME
@@ -1336,6 +1500,12 @@ ssmidge:
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+ssoggy: # maarenaurich@gmail.com
+- type: CNAME
+  value: cname.vercel-dns.com.
+steer: # U06MMBZBFAN
+- type: CNAME
+  value: duck.hackclub.app.
 stickerboard:
   ttl: 600
   type: CNAME
@@ -1379,6 +1549,9 @@ tabbed: # stolen_username on slack | U0AD4996D1U | rudranshgoel01@gmail.com
 - ttl: 600
   type: A
   value: 216.198.79.1
+tally: # oliver@vaultless.dev
+- type: CNAME
+  value: oliverbigbee.hackclub.app.
 teenapi: # thenetaji@proton.me
 - type: CNAME
   value: teentitans.hackclub.app.
@@ -1390,6 +1563,9 @@ terror:
   ttl: 600
   type: CNAME
   value: 4H4CayJ.github.io.
+thesis: # cloudglides@proton.me U0A2EKA9FAL
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 thorn: # thorn.dev49@gmail.com
 - type: AAAA
   value: 2a01:4f9:3080:3192::1966
@@ -1404,6 +1580,9 @@ timetable: # devansh.awat@gmail.com https://github.com/Devansh-awat
 tn-search: # tyleruploads@yahoo.com
 - type: CNAME
   value: tn-search.pages.dev.
+tnchess: # tyleruploads@yahoo.com
+- type: CNAME
+  value: tnchess.pages.dev.
 toonnongaeoy:
 - ttl: 600
   type: CNAME
@@ -1417,6 +1596,9 @@ troeticlicker: # admin@henrymeyer.de U0B1CCSCCLF
 my.ts-derp: # darrenwjlau@gmail.com
 - type: CNAME
   value: minori.main.sites.darrenmc.dev.
+tty: # cloudglides@proton.me U0A2EKA9FAL
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 turnstilebot: # hola@santiagortega.dev
 - type: CNAME
   value: whatsapp1.alwaysdata.net.
@@ -1498,6 +1680,9 @@ wavelength: # U04DNS0LAM9
   ttl: 600
   type: A
   value: 216.198.79.1
+wavelens: # U0BMPESLRNV
+- type: CNAME
+  value: vihaanv.hackclub.app.
 weather:
 - ttl: 600
   type: CNAME
@@ -1541,7 +1726,7 @@ work: # mahadkalam1@proton.me
     preference: 10
 wosu: # karo@hackclub.com
 - type: A
-  value: 216.198.79.1
+  value: 2.29.123.158
 wowstar: # wowstar2504@proton.me
 - ttl: 600
   type: CNAME
@@ -1554,6 +1739,39 @@ www: # mahad@hackclub.com (redirect to bare domain)
   ttl: 600
   type: CNAME
   value: xdonryt4em6uudcgsggr2va2.b.selfhosted.hackclub.com.
+xdvd: # U0A255XDA9H
+- type: ALIAS
+  value: codeberg.page.
+  octodns:
+    lenient: true
+- type: MX
+  values:
+  - exchange: mail.protonmail.ch.
+    preference: 10
+  - exchange: mailsec.protonmail.ch.
+    preference: 20
+- type: TXT
+  values:
+  - protonmail-verification=dc267fc68edba6aee36cb91b84f4722fade1c6c0
+  - v=spf1 include:_spf.protonmail.ch ~all
+_dmarc.xdvd: # U0A255XDA9H
+- type: TXT
+  value: "v=DMARC1\\; p=quarantine"
+protonmail._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
+protonmail2._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail2.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
+protonmail3._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail3.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
+_git-pages-forge-allowlist.xdvd: # U0A255XDA9H
+- type: TXT
+  value: "https://codeberg.org/xdvd/pages.git"
+_git-pages-repository.xdvd: # U0A255XDA9H
+- type: TXT
+  value: "https://codeberg.org/xdvd/pages.git"
 yahri-staging: # anson@hackclub.com
 - ttl: 600
   type: A
@@ -1586,10 +1804,16 @@ proxy.you-ship-we-vote:
 - ttl: 600
   type: A
   value: 209.112.91.50
+youthlink: # abdullahmet2011@hotmail.com
+- type: CNAME
+  value: youthlin-k.netlify.app.
 yuki-rins: # 19979598350@163.com
 - ttl: 600
   type: CNAME
   value: yukirins-021822.hackclub.app.
+edgeonereclaim.listening.yuki-rins: # 19979598350@163.com
+- type: TXT
+  value: reclaim-3ef7a83nhzuur0st3o52a7omuln65if5
 yumm: # ibukunomotude@gmail.com
 - type: CNAME
   value: yumm-burgers-shop.vercel.app.
@@ -1601,4 +1825,3 @@ zoneout: # kilecraft90@gmail.com U08GCDHM0QZ
 - ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
-
